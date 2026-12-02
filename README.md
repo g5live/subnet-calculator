@@ -1,4 +1,4 @@
-<img src="assets/brand/g5live.svg" width="480" alt="G5LIVE — Build · Understand · Apply">
+<img src="assets/brand/g5_boot.jpg" width="480" alt="G5LIVE — Boot · Create · Deploy">
 
 # Subnet Calculator
 
